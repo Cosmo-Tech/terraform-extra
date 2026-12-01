@@ -9,7 +9,7 @@ variable "azure_postgres_version" {
 }
 variable "azure_postgres_sku_name" {
   type    = string
-  default = "B_Standard_B1ms"
+  default = "GP_Standard_D2s_v3"
 }
 variable "azure_postgres_storage_mb" {
   type    = number
